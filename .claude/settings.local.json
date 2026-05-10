@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -f src/App.css)",
+      "Bash(npm run *)"
+    ]
+  }
+}
